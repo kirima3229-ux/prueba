@@ -11,6 +11,7 @@ Sistema de nómina para Puerto Rico, multi-compañía, construido con Django + P
 | 5 | Revisión de seguridad, respaldos cifrados, rotación de llaves, Docker y documentación | Completada |
 
 **Documentación:** [probarlo en su computadora (Windows o Mac)](docs/instalacion_local.md) ·
+[que otra persona lo pruebe (túnel)](docs/prueba_con_tunel.md) ·
 [instalación en producción](docs/instalacion_produccion.md) ·
 [operación: respaldos, restauración y llaves](docs/operacion.md) · [seguridad](docs/seguridad.md) ·
 [manual de uso](docs/manual_usuario.md)
